@@ -1,0 +1,7 @@
+weighted HEHC: 32.334976   code/: 32.334976   passed
+weighted HELC: 23.557251   code/: 23.557251   passed
+weighted LE: 44.107773   code/: 44.107773   passed
+no weights HEHC: 34.617813   code/: 34.617813   passed
+no weights HELC: 23.960516   code/: 23.960516   passed
+no weights LE: 41.421671   code/: 41.421671   passed
+left out: 673321 weighted workers; medians -0.02357305 and 0.60617740

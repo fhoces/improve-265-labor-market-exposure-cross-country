@@ -1,0 +1,6 @@
+four-digit ISCO codes with both indexes: 422; employment covered: 99.55 percent
+default | high exposure in all equals the companion study: passed
+a: medi | high exposure in all equals the companion study: passed
+b: no s | high exposure in all equals the companion study: passed
+c: a wo | high exposure in all equals the companion study: passed
+d: empl | high exposure in all equals the companion study: passed

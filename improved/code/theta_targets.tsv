@@ -1,0 +1,32 @@
+check	item	printed	source
+C1	lowest theta	0.31	page 13, Hand Cutters and Trimmers, 51-9031
+C1	highest theta	0.78	page 13, footnote 14, Oral and Maxillofacial Surgeons, 29-1022
+C1	median theta	0.58	page 13, footnote 14
+C2	responsibility x communication	0.083	page 46, Table A.3
+C2	physical x communication	-0.071	page 46, Table A.3
+C2	physical x responsibility	0.510	page 46, Table A.3
+C2	criticality x communication	0.121	page 46, Table A.3
+C2	criticality x responsibility	0.455	page 46, Table A.3
+C2	criticality x physical	0.363	page 46, Table A.3
+C2	routine x communication	0.379	page 46, Table A.3
+C2	routine x responsibility	-0.066	page 46, Table A.3
+C2	routine x physical	-0.002	page 46, Table A.3
+C2	routine x criticality	0.203	page 46, Table A.3
+C2	skills x communication	0.598	page 46, Table A.3
+C2	skills x responsibility	-0.200	page 46, Table A.3
+C2	skills x physical	-0.352	page 46, Table A.3
+C2	skills x criticality	0.127	page 46, Table A.3
+C2	skills x routine	0.476	page 46, Table A.3
+C3	communication x aioe	0.502	page 46, Table A.4
+C3	responsibility x aioe	-0.394	page 46, Table A.4
+C3	physical x aioe	-0.555	page 46, Table A.4
+C3	criticality x aioe	-0.026	page 46, Table A.4
+C3	routine x aioe	0.245	page 46, Table A.4
+C3	skills x aioe	0.723	page 46, Table A.4
+C4	theta x aioe	0.170	page 48, Table A.5
+C4	without communication x aioe	0.059	page 48, Table A.5
+C4	without responsibility x aioe	0.351	page 48, Table A.5
+C4	without physical x aioe	0.414	page 48, Table A.5
+C4	without criticality x aioe	0.200	page 48, Table A.5
+C4	without routine x aioe	0.132	page 48, Table A.5
+C4	without skills x aioe	-0.209	page 48, Table A.5

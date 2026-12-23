@@ -1,0 +1,14 @@
+Wed Dec 23 09:04:54 PST 2026
+Ruling of the project lead, 23 December 2026: go on and mark the gap (O*NET 25.0, weather element, mark "complementarity index not pinned"). Written before any employment share by complementarity was computed.
+f1059d74b8724323e7b6755986003032ea7c30c319741d032615a3023be90640  out/choices.tsv
+0c7070bc128413c28a4c125a0206520a6486b53110107cc3675b38f1b4581a8c  code/acs_codes.py
+503284a8b56edb57a76a852bcf7d37a763098e7b405a4973bb026aa04bb3137c  code/extract_acs.py
+820ed4b99bddebbb1251325b198efba0c4483da37f46203188ee957334d5de77  code/isco.py
+7e4dbab7f20955dc2d6287aa62f2b2befc820e3ccb934a2a9aa81e8ba20e7d36  code/shares.py
+9c8d8a5aaea5cdee69c267c63af38782a8bd0bd1a3024854f332d33b14eae7ce  code/theta_checks.py
+5b0cb33a2a8b994a6052280d3a88677c172da54985db5414dd32caf90aacd345  code/theta.py
+a6fd5da9098c2b4ad0e6efd929144247e09e0287b9dee2e02d2148c1207811e7  code/targets.tsv
+cae75b5a13e1d15fc9a8f9200e1bafff66ec6ff9d673e17484d35857af168fd9  code/theta_targets.tsv
+fd7e3879945ccd808ccc0a34122df539b82b24901bb61c0078989d78ddedce08  out/theta.csv
+2884e822883b9e08e8d460dca436481817ad9be096c985af10339b6364d7ad32  out/acs_cells.csv
+b1bdc3b8dc2760f2cff12a26008d6d5f471630cad2a18b17292e922462df7f87  out/socp_inventory.tsv

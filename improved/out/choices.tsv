@@ -1,0 +1,9 @@
+id	choice	default taken	from	stated by the authors?
+T1	O*NET release	25.0, the last on SOC 2010	plan	not stated
+T2	0 to 100 scale of a work context	(CX - 1) / 4 * 100	plan	only "a value between 0 to 100" (page 13)
+T3	8-digit O*NET codes to SOC 2010	simple mean over the codes that share the first seven characters	plan	"easily convertible" (page 13)
+T4	outdoors element	"Outdoors, Exposed to Weather" (4.C.2.a.1.c). Neither file passes C1; this one is closer on Table A.3 (mean distance 0.012 against 0.026)	rule of the plan, and the project lead's ruling of 23 December 2026 to go on and mark the gap: "complementarity index not pinned"	"Exposure to Outdoors Environments" (page 11)
+T5	occupation with a missing component	no theta (one: 15-2091 Mathematical Technicians)	ours	not stated
+S1	high complementarity	strictly above the unweighted median of theta over the 422 four-digit ISCO-08 codes with both indexes	plan	"above or below" the median (pages 25 and 26), over which occupations not stated for Figure 7
+S2	worker whose code reaches several ISCO codes	simple average of theta, as for the exposure index	plan	not stated
+S3	survey codes to ISCO-08, sample, weights, exposure index	as in the finished companion study (its choices K3 to K14 and K18), unchanged	plan	see there

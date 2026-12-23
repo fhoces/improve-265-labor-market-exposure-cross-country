@@ -1,0 +1,14 @@
+  soc10                 mark figure_2 this_work difference difference_from_the_median side_of_the_median
+29-1022             Surgeons    0.780     0.818     +0.038                     +0.005               same
+23-1023               Judges    0.707     0.745     +0.038                     +0.005               same
+53-2011       Airline pilots    0.704     0.775     +0.071                     +0.038               same
+23-1011              Lawyers    0.666     0.705     +0.039                     +0.006               same
+53-3032        Truck drivers    0.578     0.557     -0.022                     -0.055              other
+19-3011           Economists    0.545     0.584     +0.038                     +0.005               same
+27-2031              Dancers    0.542     0.580     +0.038                     +0.005               same
+41-9041        Telemarketers    0.417     0.450     +0.033                     +0.000               same
+35-9021          Dishwashers    0.409     0.447     +0.038                     +0.005               same
+        median, the red line    0.576     0.609     +0.033                                              
+largest distance of a mark from its exposure score: 0.3 pixels
+high exposure, within 0.005 of the cut: 1.3 percent of employment above it, 0.9 below it
+high exposure, within 0.02 of the cut: 3.7 percent of employment above it, 5.0 below it

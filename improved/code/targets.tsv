@@ -1,0 +1,6 @@
+item	printed	decides	rule	source
+HELC: high exposure, low complementarity	30.2	yes	equal after rounding to one decimal (the 4 percent band of 28.99 to 31.41 is not enough, because Table A.6 prints 30.53 for another calculation)	page 25, text and Figure 7
+HEHC: high exposure, high complementarity	29.5	no	reported; band 28.32 to 30.68	page 25, text and Figure 7
+LE: low exposure	40.3	no	reported; read in pixels	page 25, Figure 7
+variant a, HELC	30.53	no	reported	page 51, Table A.6; employment source not named
+variant a, HEHC	24.08	no	reported	page 51, Table A.6; employment source not named

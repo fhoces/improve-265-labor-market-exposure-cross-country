@@ -1,0 +1,19 @@
+run	group	printed	this work	difference	result
+default	HELC	30.2	23.56	-6.64	miss
+default	HEHC	29.5	32.33	+2.83	
+default	LE	40.3	44.11	+3.81	
+a: medians over the SOC 2010 occupations	HELC	30.2	24.52	-5.68	miss, not adopted
+a: medians over the SOC 2010 occupations	HEHC	29.5	31.90	+2.40	
+a: medians over the SOC 2010 occupations	LE	40.3	43.58	+3.28	
+b: no survey weights	HELC	30.2	23.96	-6.24	miss, not adopted
+b: no survey weights	HEHC	29.5	34.62	+5.12	
+b: no survey weights	LE	40.3	41.42	+1.12	
+c: a worker split equally across the ISCO codes reached	HELC	30.2	25.14	-5.06	miss, not adopted
+c: a worker split equally across the ISCO codes reached	HEHC	29.5	30.99	+1.49	
+c: a worker split equally across the ISCO codes reached	LE	40.3	43.87	+3.57	
+d: employment-weighted averages in the crosswalk	HELC	30.2	22.28	-7.92	miss, not adopted
+d: employment-weighted averages in the crosswalk	HEHC	29.5	33.13	+3.63	
+d: employment-weighted averages in the crosswalk	LE	40.3	44.59	+4.29	
+default	HEHC and HELC together	59.7	55.89	-3.81	
+a, against Table A.6	HELC	30.53	24.52	-6.01	
+a, against Table A.6	HEHC	24.08	31.90	+7.82	

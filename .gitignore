@@ -1,0 +1,10 @@
+__pycache__/
+*.pdf
+*.zip
+improved/inputs/*
+!improved/inputs/SOURCES.tsv
+# scores of an index whose repository states no licence; made by improved/run_all.sh
+improved/out/theta.csv
+improved/out/theta_25_0_cover.csv
+improved/out/theta_25_0_weather.csv
+improved/out/index_isco.csv
