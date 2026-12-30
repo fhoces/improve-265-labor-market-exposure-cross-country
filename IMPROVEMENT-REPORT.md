@@ -5,8 +5,8 @@
 | Study | Labor Market Exposure to AI: Cross-country Differences and Distributional Implications |
 | Authors | Carlo Pizzinelli, Augustus Panton, Marina M. Tavares, Mauro Cazzaniga and Longji Li, 2023, newer version 2024 |
 | Version used | The version of 31 May 2024, linked from two authors' pages, https://drive.google.com/file/d/1On-w3BUq5MkR4flcNjlLklm4oY--BxM3/view. Page numbers are the printed ones. An earlier version is IMF Working Paper 23/216 |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 5 of 7: the calculation runs from the raw public files, and the main number does not match; marks "our code", "our choices for unstated parameters" and "complementarity index not pinned" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 4 of 6: the calculation runs from the raw public files, and the main number does not match; marks "our code", "our choices for unstated parameters" and "complementarity index not pinned" |
 | Date | 23 December 2026 |
 | Done by | Fable 5.2 (plan, 21 November 2026) and Claude Opus 5.6 (update of the plan, code, report), checked by a second agent of the same model, under the census project's improvement protocol |
 | Cost | 4.05 dollars at API list prices: 1.79 for the searches, the code and its checks and 2.26 for the second check and this repository |
